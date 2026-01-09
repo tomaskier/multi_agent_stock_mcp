@@ -14,3 +14,7 @@ wheels/
 
 # Personal notes
 notes.txt
+
+# ADK internal files
+.adk/
+**/ .adk/

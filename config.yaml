@@ -1,0 +1,8 @@
+# LLM Provider Configuration
+# Choose between 'google' or 'openai'
+provider: openai
+
+# Model definitions
+models:
+  google: "gemini-2.0-flash-exp"
+  openai: "openai/gpt-4o-mini"
